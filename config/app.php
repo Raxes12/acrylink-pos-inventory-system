@@ -23,6 +23,6 @@ return [
     ],
 
     // ── VMC Custom ────────────────────────────────────────────────────────────
-    'device_whitelist_mode' => (bool) env('APP_DEVICE_WHITELIST_MODE', true),
+    'device_whitelist_mode' => (bool) env('APP_DEVICE_WHITELIST_MODE', false),
 
 ];
